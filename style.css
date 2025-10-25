@@ -1,0 +1,81 @@
+:root {
+  --bg: #f2ede3;       
+  --text: #5c4438;     
+  --muted: #8b7361;  
+  --accent: #a67c52;   
+  --card-bg: #e6d8c3; 
+  --border: #c8b29a;   
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,#f3f4f6 0%,#ffffff 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  max-width:980px;
+  margin:36px auto;
+  padding:28px;
+}
+.profile{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  margin-bottom:18px;
+}
+.avatar{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  overflow:hidden;
+  flex-shrink:0;
+  border:2px solid var(--border);
+  background:#ddd;
+}
+.avatar img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.profile-info h1{
+  margin:0;
+  font-size:22px;
+  letter-spacing:0.2px;
+}
+.role{margin:6px 0 0;color:var(--muted)}
+.address{margin:6px 0 0;color:var(--muted);font-size:14px}
+.quick-contact{margin-left:auto;text-align:right;color:var(--muted);font-size:14px}
+.columns{display:flex;gap:24px;align-items:flex-start}
+.left{flex:1;min-width:240px}
+.right{flex:2;min-width:360px}
+.card{
+  background:var(--card-bg);
+  padding:16px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  margin-bottom:16px;
+}
+.section-title{font-size:14px;margin:0 0 10px 0;font-weight:700}
+.muted{color:var(--muted);line-height:1.45}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skill{background:#fff;padding:6px 10px;border-radius:6px;border:1px solid var(--border);font-size:13px}
+.job{margin-bottom:12px}
+.job h3{margin:0;font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin:6px 0}
+ul{margin:8px 0 0 18px}
+.actions{display:flex;gap:12px;margin-top:6px}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--border)}
+@media (max-width:880px){
+  .columns{flex-direction:column}
+  .quick-contact{text-align:left;margin-left:0}
+  .avatar{width:92px;height:92px}
+}
+@media print{
+  body{background:#fff}
+  .btn{display:none}
+}
